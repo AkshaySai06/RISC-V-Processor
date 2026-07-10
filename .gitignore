@@ -1,0 +1,25 @@
+# Vivado temporary and cache directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.jobs/
+.Xil/
+
+# Vivado auto-generated log and journal files
+*.log
+*.jou
+*.str
+*.backup
+*.os
+
+# Local/user specific settings
+.Xil/*
+*.userfs
+*.xpr.user
+
+# OS-specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
